@@ -1,0 +1,15 @@
+# RacquetPro
+
+RacquetPro is a mobile app that helps racquet sports coaches and players organize
+lessons, schedules, players, packages, credits, payments and financial reporting,
+with Google Calendar synchronization. Built with squash coaching in mind.
+
+- Official website: https://racquetproapp.ca/ (available in 32 languages, one URL
+  per language, e.g. https://racquetproapp.ca/en/ and https://racquetproapp.ca/fr/)
+- Apple App Store: https://apps.apple.com/ca/app/racquetpro/id6801549759
+- Google Play: https://play.google.com/store/apps/details?id=com.emergent.rosterscheduler.najr2b
+- Privacy Policy: https://racquetproapp.ca/privacy.html
+- Terms of Service: https://racquetproapp.ca/terms.html
+
+The RacquetPro app itself is currently available in English. This file describes
+the website and product only.
